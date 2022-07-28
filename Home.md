@@ -45,14 +45,14 @@ It will execute a single job, _build_, that is going to create the Docker image 
 ## Next Steps
 ### Add a DB
 Implement a DB to track the history of calls made to the api server.
-#### steps
+#### Steps
 * Create the DB schema
 * Create a deployment in k8s
 * Create a function so the api server can write in the DB.
 
 ### Add test suite
 Add jobs to the CI to make a test suite of the api server and the DB.
-#### steps
+#### Steps
 * Make a test script for each endpoints
 * Make a script for the DB
 * Make a job in the CI to call the scripts
