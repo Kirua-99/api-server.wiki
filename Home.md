@@ -41,3 +41,18 @@ This folder contains the GitHub Action that are execute whenever a commit with a
 
 #### build
 It will execute a single job, _build_, that is going to create the Docker image and push it to Docker hub under my Dockerhub account. It will also applied a version to the newly created image, the version will be the same as the one written in the committed tag. Hence, it is important to respect the convention for the tag pushed on master.
+
+## Next Steps
+### Add a DB
+Implement a DB to track the history of calls made to the api server.
+#### steps
+* Create the DB schema
+* Create a deployment in k8s
+* Create a function so the api server can write in the DB.
+
+### Add test suite
+Add jobs to the CI to make a test suite of the api server and the DB.
+#### steps
+* Make a test script for each endpoints
+* Make a script for the DB
+* Make a job in the CI to call the scripts
